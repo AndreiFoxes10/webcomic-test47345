@@ -1,0 +1,22 @@
+name: RSS test
+on:
+  push:
+    branches:
+      - pages
+
+jobs: 
+  test:
+    runs-on: codeberg-small
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --version && npm --version
+      - run: ls
+      - run: node js/rarebit-rss.js
+      - run: ls
+      - run: cat feed/comic.xml
+      - run: |
+          git config --global user.email "andreifoxes10@noreply.codeberg.org"
+          git config --global user.name "AndreiFoxes10"
+          git add feed/comic.xml
+          git commit -m "rss test"
+          git push
