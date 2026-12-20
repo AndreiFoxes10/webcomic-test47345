@@ -1,8 +1,8 @@
 // usage: run the command `node comic_feed.js`. make sure you have <https://nodejs.org/> installed.
 // STUFF WHICH YOU SHOULD SET TO YOUR OWN COMIC'S INFO
 const url = 'https://rarebit.neocities.org/rarebit/'; // base URL (make sure to include the slash at the end)
-const title = 'Rarebit Feed'; // title of the RSS feed
-const description = 'undefined'; // description of the RSS feed
+const title = 'My webcomic feed'; // title of the RSS feed
+const description = 'Hello, enjoy to read my Webcomic Page!'; // description of the RSS feed
 const outputFile = 'feed/comic.rss'; // name of file to output to
 // END OF STUFF
 
