@@ -1,0 +1,23 @@
+# This is auto-generate feed file via Node.js and GitHub Actions. (By the way, Ubuntu and Node.js are already installed.)
+name: Super Rarebit Webcomic Feed - Feed Auto Modification
+on:
+    push:
+        branches:
+            - main # Or try other branches.
+
+jobs:
+    test:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+            - run: node --version
+            - run: ls
+            - run: node js/comic_feed.js
+            - run: ls
+            - run: cat feed/comic.xml # Replace file format to ".xml" with ".rss" or ".atom"; or remove "- run: cat feed/comic.xml" if you don't need.
+            - run: |
+                git config --global user.email "github-actions[bot]@users.noreply.github.com"
+                git config --global user.name "github-actions[bot]"
+                git add feed/comic.xml # Replace file format to ".xml" with ".rss" or ".atom".
+                git commit -m "Feed Auto Modification"
+                git push
