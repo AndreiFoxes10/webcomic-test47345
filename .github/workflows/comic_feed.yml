@@ -1,5 +1,5 @@
 # This is auto-generate feed file via Node.js and GitHub Actions. (By the way, Ubuntu and Node.js are already installed.)
-name: Super Rarebit Webcomic Feed - Feed Auto Modification
+name: Super Rarebit Webcomic Feed
 on:
     push:
         branches:
