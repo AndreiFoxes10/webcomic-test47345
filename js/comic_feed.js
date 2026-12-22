@@ -4,7 +4,7 @@ const url = 'https://rarebit.neocities.org/rarebit/'; // base URL (make sure to 
 const title = 'My webcomic feed'; // title of the RSS feed
 const description = 'Hello, enjoy to read my Webcomic Page!'; // description of the RSS feed
 const outputFile = 'feed/comic.rss'; // name of file to output to
-// END OF STUFF
+// END OF STUFFf
 
 const url2 = process.cwd();
 const path = require('node:path');
