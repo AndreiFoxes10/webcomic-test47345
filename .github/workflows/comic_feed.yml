@@ -3,7 +3,7 @@ name: Super Rarebit Webcomic Feed - Feed Auto Modification
 on:
     push:
         branches:
-            - main # Or try other branches.
+            - main # Or try other branches. 
 
 jobs:
     test:
