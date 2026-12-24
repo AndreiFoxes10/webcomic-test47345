@@ -3,7 +3,7 @@
 const url = 'https://andreifoxes10.github.io/webcomic-test89472/'; // base URL (make sure to include the slash at the end)
 const title = 'Rarebit Feed Atom Test'; // title of the RSS feed
 const description = 'Enjoy to read the Webcomic Page!'; // description of the RSS feed
-const outputFile = 'feed/comic.xml'; // name of file to output to
+const outputFile = 'feed/comic.atom'; // name of file to output to
 // END OF STUFF
 
 const url2 = process.cwd();
